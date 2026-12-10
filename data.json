@@ -1,6 +1,6 @@
 {
-  "generated_at": "10.12.2026 06:16 UTC",
-  "generated_ts": "2026-12-10T06:16:40.410393Z",
+  "generated_at": "10.12.2026 21:22 UTC",
+  "generated_ts": "2026-12-10T21:22:34.066677Z",
   "ecb": {
     "dfr": 2.5,
     "dfr_date": "2026-09-16",
@@ -10,19 +10,19 @@
   },
   "fed": {
     "effr": 3.89,
-    "effr_date": "2026-12-08",
-    "cpi": 4.1,
-    "cpi_date": "2026-10"
+    "effr_date": "2026-12-09",
+    "cpi": 3.7,
+    "cpi_date": "2026-11"
   },
   "yields": {
-    "us2y": 4.83,
-    "us2y_date": "2026-12-08",
-    "de2y": 2.986576681,
-    "de2y_date": "2026-12-08"
+    "us2y": 4.78,
+    "us2y_date": "2026-12-09",
+    "de2y": 2.9763739893,
+    "de2y_date": "2026-12-09"
   },
   "signals": {
     "rate_diff": 1.39,
-    "yield_spread": 1.84,
+    "yield_spread": 1.8,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
     "cot_bias": "NET-SHORT",
@@ -30,10 +30,10 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.088,
-    "date": "2026-12-09",
-    "prev": 1.0846,
-    "chg_pct": 0.31
+    "rate": 1.0855,
+    "date": "2026-12-10",
+    "prev": 1.088,
+    "chg_pct": -0.23
   },
   "cot": {
     "date": "2026-12-01",
@@ -157,6 +157,11 @@
     "NFP": {
       "value": -6,
       "unit": "K",
+      "date": "2026-11"
+    },
+    "CPI": {
+      "value": 3.7,
+      "unit": "%",
       "date": "2026-11"
     },
     "PPI": {
