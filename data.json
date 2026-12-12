@@ -1,6 +1,6 @@
 {
-  "generated_at": "11.12.2026 22:25 UTC",
-  "generated_ts": "2026-12-11T22:25:53.925663Z",
+  "generated_at": "12.12.2026 08:09 UTC",
+  "generated_ts": "2026-12-12T08:09:18.808037Z",
   "ecb": {
     "dfr": 2.5,
     "dfr_date": "2026-09-16",
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 47
+      "days": 46
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 19
+      "days": 18
     },
     {
       "label": "NFP",
@@ -138,19 +138,19 @@
       "label": "PPI m/m",
       "importance": "low",
       "date": "15.12.2026",
-      "days": 4
+      "days": 3
     },
     {
       "label": "EZB",
       "importance": "low",
       "date": "17.12.2026",
-      "days": 6
+      "days": 5
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 20
+      "days": 19
     }
   ],
   "actuals": {
