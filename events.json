@@ -138,10 +138,10 @@
     {
       "label": "EZB",
       "date": "17.12.2026",
-      "previous": "",
+      "previous": "2.65",
       "forecast": "2.9",
       "note": "",
-      "bias": null,
+      "bias": "BULLISCH",
       "actual": false
     },
     {
@@ -429,5 +429,5 @@
       "actual": false
     }
   ],
-  "last_updated": "2026-12-15T12:57:01.314Z"
+  "last_updated": "2026-12-15T12:57:32.381Z"
 }
