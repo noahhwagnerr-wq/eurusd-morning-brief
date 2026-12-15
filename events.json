@@ -136,6 +136,15 @@
       "actual": false
     },
     {
+      "label": "EZB",
+      "date": "17.12.2026",
+      "previous": "",
+      "forecast": "2.9",
+      "note": "",
+      "bias": null,
+      "actual": false
+    },
+    {
       "id": "nfp-2026-07-02",
       "label": "NFP",
       "importance": "medium",
@@ -420,5 +429,5 @@
       "actual": false
     }
   ],
-  "last_updated": "2026-12-15T12:56:06.015Z"
+  "last_updated": "2026-12-15T12:57:01.314Z"
 }
