@@ -409,7 +409,16 @@
       "note": "",
       "bias": "BULLISCH",
       "actual": false
+    },
+    {
+      "label": "PPI m/m",
+      "date": "15.12.2026",
+      "previous": "0.3",
+      "forecast": "-0.2",
+      "note": "",
+      "bias": "BULLISCH",
+      "actual": false
     }
   ],
-  "last_updated": "2026-12-01T05:09:41.235Z"
+  "last_updated": "2026-12-15T12:56:06.015Z"
 }
