@@ -1,6 +1,6 @@
 {
-  "generated_at": "15.12.2026 12:59 UTC",
-  "generated_ts": "2026-12-15T12:59:23.685756Z",
+  "generated_at": "16.12.2026 01:34 UTC",
+  "generated_ts": "2026-12-16T01:34:36.919134Z",
   "ecb": {
     "dfr": 2.5,
     "dfr_date": "2026-09-16",
@@ -10,19 +10,19 @@
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-11",
+    "effr_date": "2026-12-14",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
-    "us2y": 4.74,
-    "us2y_date": "2026-12-11",
+    "us2y": 4.72,
+    "us2y_date": "2026-12-14",
     "de2y": 2.9384880389,
     "de2y_date": "2026-12-14"
   },
   "signals": {
     "rate_diff": 1.64,
-    "yield_spread": 1.8,
+    "yield_spread": 1.78,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
     "cot_bias": "NET-SHORT",
@@ -30,10 +30,10 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.0754,
-    "date": "2026-12-14",
-    "prev": 1.082,
-    "chg_pct": -0.61
+    "rate": 1.0733,
+    "date": "2026-12-15",
+    "prev": 1.0754,
+    "chg_pct": -0.2
   },
   "cot": {
     "date": "2026-12-08",
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 43
+      "days": 42
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 15
+      "days": 14
     },
     {
       "label": "NFP",
@@ -137,20 +137,20 @@
     {
       "label": "PPI m/m",
       "importance": "low",
-      "date": "15.12.2026",
-      "days": 0
+      "date": "N/A",
+      "days": null
     },
     {
       "label": "EZB",
       "importance": "low",
       "date": "17.12.2026",
-      "days": 2
+      "days": 1
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 16
+      "days": 15
     }
   ],
   "actuals": {
@@ -165,9 +165,9 @@
       "date": "2026-11"
     },
     "PPI": {
-      "value": 6.5,
+      "value": 5.7,
       "unit": "%",
-      "date": "2026-10"
+      "date": "2026-11"
     }
   },
   "release_results": [
@@ -179,10 +179,6 @@
     }
   ],
   "spread_history": [
-    {
-      "date": "08.09",
-      "spread": 1.47
-    },
     {
       "date": "14.09",
       "spread": 1.42
@@ -234,6 +230,10 @@
     {
       "date": "07.12",
       "spread": 1.79
+    },
+    {
+      "date": "14.12",
+      "spread": 1.78
     }
   ],
   "calendar_warning": null
