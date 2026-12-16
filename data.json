@@ -1,6 +1,6 @@
 {
-  "generated_at": "16.12.2026 07:17 UTC",
-  "generated_ts": "2026-12-16T07:17:24.332971Z",
+  "generated_at": "16.12.2026 16:19 UTC",
+  "generated_ts": "2026-12-16T16:19:14.249027Z",
   "ecb": {
     "dfr": 2.5,
     "dfr_date": "2026-09-16",
@@ -17,12 +17,12 @@
   "yields": {
     "us2y": 4.72,
     "us2y_date": "2026-12-14",
-    "de2y": 2.9384880389,
-    "de2y_date": "2026-12-14"
+    "de2y": 2.9213974054,
+    "de2y_date": "2026-12-15"
   },
   "signals": {
     "rate_diff": 1.64,
-    "yield_spread": 1.78,
+    "yield_spread": 1.8,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
     "cot_bias": "NET-SHORT",
@@ -30,10 +30,10 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.0733,
-    "date": "2026-12-15",
-    "prev": 1.0754,
-    "chg_pct": -0.2
+    "rate": 1.0704,
+    "date": "2026-12-16",
+    "prev": 1.0733,
+    "chg_pct": -0.27
   },
   "cot": {
     "date": "2026-12-08",
