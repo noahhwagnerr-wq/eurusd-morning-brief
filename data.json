@@ -1,6 +1,6 @@
 {
-  "generated_at": "16.12.2026 16:19 UTC",
-  "generated_ts": "2026-12-16T16:19:14.249027Z",
+  "generated_at": "17.12.2026 11:55 UTC",
+  "generated_ts": "2026-12-17T11:55:53.051442Z",
   "ecb": {
     "dfr": 2.5,
     "dfr_date": "2026-09-16",
@@ -10,15 +10,15 @@
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-14",
+    "effr_date": "2026-12-15",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
-    "us2y": 4.72,
-    "us2y_date": "2026-12-14",
-    "de2y": 2.9213974054,
-    "de2y_date": "2026-12-15"
+    "us2y": 4.67,
+    "us2y_date": "2026-12-15",
+    "de2y": 2.8671340957,
+    "de2y_date": "2026-12-16"
   },
   "signals": {
     "rate_diff": 1.64,
@@ -36,20 +36,16 @@
     "chg_pct": -0.27
   },
   "cot": {
-    "date": "2026-12-08",
-    "net": -81580,
-    "delta_net": -18879,
-    "long_pct": 11.7,
-    "short_pct": 20.6,
-    "net_pct": -8.9,
-    "oi": 911914,
+    "date": "2026-12-14",
+    "net": -76438,
+    "delta_net": 5142,
+    "long_pct": 11.5,
+    "short_pct": 19.1,
+    "net_pct": -7.6,
+    "oi": 1008995,
     "bias": "NET-SHORT",
     "source": "Disaggregated/Leveraged Money",
     "history": [
-      {
-        "date": "01.09",
-        "net": -38173
-      },
       {
         "date": "08.09",
         "net": -33285
@@ -105,6 +101,10 @@
       {
         "date": "08.12",
         "net": -81580
+      },
+      {
+        "date": "14.12",
+        "net": -76438
       }
     ]
   },
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 42
+      "days": 41
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 14
+      "days": 13
     },
     {
       "label": "NFP",
@@ -143,14 +143,14 @@
     {
       "label": "EZB",
       "importance": "low",
-      "date": "17.12.2026",
-      "days": 1
+      "date": "04.02.2027",
+      "days": 49
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 15
+      "days": 14
     }
   ],
   "actuals": {
@@ -170,14 +170,7 @@
       "date": "2026-11"
     }
   },
-  "release_results": [
-    {
-      "label": "FOMC",
-      "date": "09.12.",
-      "detail": "Zielband 4.25% (zuvor 4.00%)",
-      "signal": "BÄRISCH"
-    }
-  ],
+  "release_results": [],
   "spread_history": [
     {
       "date": "14.09",
