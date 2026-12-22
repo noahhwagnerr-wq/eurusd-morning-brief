@@ -1,27 +1,27 @@
 {
-  "generated_at": "21.12.2026 13:33 UTC",
-  "generated_ts": "2026-12-21T13:33:35.196331Z",
+  "generated_at": "22.12.2026 05:44 UTC",
+  "generated_ts": "2026-12-22T05:44:23.860173Z",
   "ecb": {
-    "dfr": 2.5,
-    "dfr_date": "2026-12-21",
-    "dfr_prev": 2.25,
-    "hicp": 1.9,
-    "hicp_date": "2025-12"
+    "dfr": 2.75,
+    "dfr_date": "2026-12-23",
+    "dfr_prev": 2.5,
+    "hicp": 3.7,
+    "hicp_date": "2026-11"
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-17",
+    "effr_date": "2026-12-18",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
     "us2y": 4.81,
-    "us2y_date": "2026-12-17",
-    "de2y": 2.9694385018,
-    "de2y_date": "2026-12-17"
+    "us2y_date": "2026-12-18",
+    "de2y": 2.9693741343,
+    "de2y_date": "2026-12-18"
   },
   "signals": {
-    "rate_diff": 1.64,
+    "rate_diff": 1.39,
     "yield_spread": 1.84,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
@@ -29,7 +29,12 @@
     "retail_bias": "N/A",
     "overall_bias": "BÄRISCH"
   },
-  "fx": null,
+  "fx": {
+    "rate": 1.0707,
+    "date": "2026-12-21",
+    "prev": 1.0704,
+    "chg_pct": 0.03
+  },
   "cot": {
     "date": "2026-12-16",
     "net": -79224,
@@ -109,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 37
+      "days": 36
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 9
+      "days": 8
     },
     {
       "label": "NFP",
@@ -139,13 +144,13 @@
       "label": "EZB",
       "importance": "low",
       "date": "04.02.2027",
-      "days": 45
+      "days": 44
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 10
+      "days": 9
     }
   ],
   "actuals": {
@@ -166,6 +171,63 @@
     }
   },
   "release_results": [],
-  "spread_history": [],
+  "spread_history": [
+    {
+      "date": "14.09",
+      "spread": 1.42
+    },
+    {
+      "date": "21.09",
+      "spread": 1.61
+    },
+    {
+      "date": "28.09",
+      "spread": 1.69
+    },
+    {
+      "date": "05.10",
+      "spread": 1.84
+    },
+    {
+      "date": "13.10",
+      "spread": 1.71
+    },
+    {
+      "date": "19.10",
+      "spread": 1.72
+    },
+    {
+      "date": "26.10",
+      "spread": 1.65
+    },
+    {
+      "date": "02.11",
+      "spread": 1.6
+    },
+    {
+      "date": "09.11",
+      "spread": 1.62
+    },
+    {
+      "date": "16.11",
+      "spread": 1.72
+    },
+    {
+      "date": "23.11",
+      "spread": 1.6
+    },
+    {
+      "date": "30.11",
+      "spread": 1.72
+    },
+    {
+      "date": "07.12",
+      "spread": 1.79
+    },
+    {
+      "date": "14.12",
+      "spread": 1.78
+    }
+  ],
   "calendar_warning": null
 }
