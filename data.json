@@ -1,28 +1,28 @@
 {
-  "generated_at": "22.12.2026 12:59 UTC",
-  "generated_ts": "2026-12-22T12:59:05.413772Z",
+  "generated_at": "23.12.2026 04:45 UTC",
+  "generated_ts": "2026-12-23T04:45:14.292763Z",
   "ecb": {
     "dfr": 2.5,
-    "dfr_date": "2026-12-21",
+    "dfr_date": "2026-12-22",
     "dfr_prev": 2.25,
-    "hicp": 3.7,
-    "hicp_date": "2026-11"
+    "hicp": null,
+    "hicp_date": "N/A"
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-18",
+    "effr_date": "2026-12-21",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
-    "us2y": 4.81,
-    "us2y_date": "2026-12-18",
+    "us2y": 4.86,
+    "us2y_date": "2026-12-21",
     "de2y": 2.9693741343,
     "de2y_date": "2026-12-18"
   },
   "signals": {
     "rate_diff": 1.64,
-    "yield_spread": 1.84,
+    "yield_spread": 1.89,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
     "cot_bias": "NET-SHORT",
@@ -30,10 +30,10 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.0707,
-    "date": "2026-12-21",
-    "prev": 1.0704,
-    "chg_pct": 0.03
+    "rate": 1.069,
+    "date": "2026-12-22",
+    "prev": 1.0707,
+    "chg_pct": -0.16
   },
   "cot": {
     "date": "2026-12-16",
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 36
+      "days": 35
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 8
+      "days": 7
     },
     {
       "label": "NFP",
@@ -144,13 +144,13 @@
       "label": "EZB",
       "importance": "low",
       "date": "04.02.2027",
-      "days": 44
+      "days": 43
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 9
+      "days": 8
     }
   ],
   "actuals": {
