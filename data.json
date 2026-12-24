@@ -1,28 +1,28 @@
 {
-  "generated_at": "23.12.2026 12:41 UTC",
-  "generated_ts": "2026-12-23T12:41:50.955277Z",
+  "generated_at": "24.12.2026 04:20 UTC",
+  "generated_ts": "2026-12-24T04:20:27.411555Z",
   "ecb": {
     "dfr": 2.75,
     "dfr_date": "2026-12-23",
     "dfr_prev": 2.5,
-    "hicp": 3.7,
-    "hicp_date": "2026-11"
+    "hicp": 1.9,
+    "hicp_date": "2025-12"
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-21",
+    "effr_date": "2026-12-22",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
-    "us2y": 4.86,
-    "us2y_date": "2026-12-21",
+    "us2y": 4.85,
+    "us2y_date": "2026-12-22",
     "de2y": 3.0002736791,
     "de2y_date": "2026-12-22"
   },
   "signals": {
     "rate_diff": 1.39,
-    "yield_spread": 1.86,
+    "yield_spread": 1.85,
     "rate_bias": "BÄRISCH",
     "yield_bias": "USD-Vorteil",
     "cot_bias": "NET-SHORT",
@@ -30,26 +30,22 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.069,
-    "date": "2026-12-22",
-    "prev": 1.0707,
-    "chg_pct": -0.16
+    "rate": 1.0678,
+    "date": "2026-12-23",
+    "prev": 1.069,
+    "chg_pct": -0.11
   },
   "cot": {
-    "date": "2026-12-16",
-    "net": -79224,
-    "delta_net": -2786,
-    "long_pct": 12.9,
-    "short_pct": 22.3,
+    "date": "2026-12-21",
+    "net": -80125,
+    "delta_net": -901,
+    "long_pct": 13.1,
+    "short_pct": 22.6,
     "net_pct": -9.4,
-    "oi": 846693,
+    "oi": 849851,
     "bias": "NET-SHORT",
     "source": "Disaggregated/Leveraged Money",
     "history": [
-      {
-        "date": "15.09",
-        "net": -28156
-      },
       {
         "date": "22.09",
         "net": -26694
@@ -105,6 +101,10 @@
       {
         "date": "16.12",
         "net": -79224
+      },
+      {
+        "date": "21.12",
+        "net": -80125
       }
     ]
   },
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 35
+      "days": 34
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
       "date": "30.12.2026",
-      "days": 7
+      "days": 6
     },
     {
       "label": "NFP",
@@ -144,13 +144,13 @@
       "label": "EZB",
       "importance": "low",
       "date": "04.02.2027",
-      "days": 43
+      "days": 42
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 8
+      "days": 7
     }
   ],
   "actuals": {
