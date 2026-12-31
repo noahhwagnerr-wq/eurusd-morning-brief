@@ -1,6 +1,6 @@
 {
-  "generated_at": "30.12.2026 13:11 UTC",
-  "generated_ts": "2026-12-30T13:11:05.220283Z",
+  "generated_at": "31.12.2026 13:29 UTC",
+  "generated_ts": "2026-12-31T13:29:23.527340Z",
   "ecb": {
     "dfr": 2.75,
     "dfr_date": "2026-12-23",
@@ -10,13 +10,13 @@
   },
   "fed": {
     "effr": 4.14,
-    "effr_date": "2026-12-28",
+    "effr_date": "2026-12-29",
     "cpi": 3.7,
     "cpi_date": "2026-11"
   },
   "yields": {
     "us2y": 4.85,
-    "us2y_date": "2026-12-28",
+    "us2y_date": "2026-12-29",
     "de2y": 3.0259734333,
     "de2y_date": "2026-12-29"
   },
@@ -30,26 +30,22 @@
     "overall_bias": "BÄRISCH"
   },
   "fx": {
-    "rate": 1.0662,
-    "date": "2026-12-29",
-    "prev": 1.0677,
-    "chg_pct": -0.14
+    "rate": 1.0597,
+    "date": "2026-12-30",
+    "prev": 1.0662,
+    "chg_pct": -0.61
   },
   "cot": {
-    "date": "2026-12-21",
-    "net": -80125,
-    "delta_net": -901,
-    "long_pct": 13.1,
-    "short_pct": 22.6,
-    "net_pct": -9.4,
-    "oi": 849851,
+    "date": "2026-12-28",
+    "net": -84354,
+    "delta_net": -4229,
+    "long_pct": 13.4,
+    "short_pct": 23.3,
+    "net_pct": -9.8,
+    "oi": 858051,
     "bias": "NET-SHORT",
     "source": "Disaggregated/Leveraged Money",
     "history": [
-      {
-        "date": "22.09",
-        "net": -26694
-      },
       {
         "date": "29.09",
         "net": -39265
@@ -105,6 +101,10 @@
       {
         "date": "21.12",
         "net": -80125
+      },
+      {
+        "date": "28.12",
+        "net": -84354
       }
     ]
   },
@@ -114,13 +114,13 @@
       "label": "FOMC",
       "importance": "high",
       "date": "27.01.2027",
-      "days": 28
+      "days": 27
     },
     {
       "label": "FOMC-Prot.",
       "importance": "medium",
-      "date": "30.12.2026",
-      "days": 0
+      "date": "17.02.2027",
+      "days": 48
     },
     {
       "label": "NFP",
@@ -144,13 +144,13 @@
       "label": "EZB",
       "importance": "low",
       "date": "04.02.2027",
-      "days": 36
+      "days": 35
     },
     {
       "label": "EZB-Prot.",
       "importance": "low",
       "date": "31.12.2026",
-      "days": 1
+      "days": 0
     }
   ],
   "actuals": {
@@ -175,6 +175,12 @@
       "label": "FOMC-Prot.",
       "date": "30.12.",
       "detail": "US-2Y-Schluss ausstehend (~22:15 MESZ)",
+      "signal": "AUSSTEHEND"
+    },
+    {
+      "label": "EZB-Prot.",
+      "date": "31.12.",
+      "detail": "EUR-2Y-Schluss ausstehend",
       "signal": "AUSSTEHEND"
     }
   ],
